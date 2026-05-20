@@ -1,0 +1,9 @@
+Video URL:
+https://toradora728.github.io/player/?list=https://raw.githubusercontent.com/toradora728/de518cc316065920/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://toradora728.github.io/player/?list=https://raw.githubusercontent.com/toradora728/de518cc316065920/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.dizzyhost.tech/subtitles/a2fe837a48d0eb119642ff7fd5dd3f17.srt
+  - jpn (Subtitle 2): https://user-images.dizzyhost.tech/subtitles/aa83b989588fbdf2a8bf51231b28840f.srt
